@@ -233,8 +233,7 @@ const FireworksSurprise = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 1.5, duration: 1 }}
               >
-                She said YES.
-              </motion.h2>
+                “Hearts Aligned. Promise Sealed.” ❤️✨              </motion.h2>
               <motion.p
                 className="font-body text-lg text-foreground/60"
                 initial={{ opacity: 0 }}
